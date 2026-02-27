@@ -1,5 +1,8 @@
 {
   "name": "Design system",
-  "version": "0.2",
-  "depends_on": ["theme"]
+  "version": "0.2.1",
+  "depends_on": [
+    "elitea_core"
+  ],
+  "init_after": []
 }
